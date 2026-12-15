@@ -2,6 +2,6 @@
   "versionCode": 27,
   "versionName": "4.3.7",
   "apkUrl": "https://github.com/Djaeger1/gemini-android-agent/releases/download/v4.3.7/GeminiAndroidAgent-v4.3.7-linux-pkg.apk",
-  "sha256": "c5a63aed22a7de9d1dec3cd1aa50e99c8e41e6bd97b944fbdd6f2ae81fab1e4b",
+  "sha256": "a8fb4f5e2f48977e4655f6b48e7c2c49426a369adb1c55ca2943f7de8aa4c825",
   "changelog": "Pembaruan Aplikasi (OTA) otomatis dengan verifikasi SHA-256."
 }
