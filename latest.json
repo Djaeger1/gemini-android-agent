@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "4.3.7",
-  "apkUrl": "https://github.com/Djaeger1/gemini-android-agent/releases/download/v4.3.7/GeminiAndroidAgent-v4.3.7-linux-pkg.apk",
-  "sha256": "a8fb4f5e2f48977e4655f6b48e7c2c49426a369adb1c55ca2943f7de8aa4c825",
-  "changelog": "Pembaruan Aplikasi (OTA) otomatis dengan verifikasi SHA-256."
+  "versionCode": 28,
+  "versionName": "4.3.8",
+  "apkUrl": "https://github.com/Djaeger1/gemini-android-agent/releases/download/v4.3.8/GeminiAndroidAgent-v4.3.8-linux-pkg.apk",
+  "sha256": "70f84d95be6d70733b16719d31b3ab78c012e2324464f3289ca6b892ac279209",
+  "changelog": "Delta Patch OTA hemat kuota (untuk update v4.3.9+ cukup ~200 KB-2 MB)."
 }
