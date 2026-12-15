@@ -1,7 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "4.3.8",
-  "apkUrl": "https://github.com/Djaeger1/gemini-android-agent/releases/download/v4.3.8/GeminiAndroidAgent-v4.3.8-linux-pkg.apk",
-  "sha256": "63d295302bf53904c8f0775e526aad81f857a9ee75ad6ec21ed5587291bbe248",
-  "changelog": "Build 30: Notifikasi & auto-popup installer Non-Root + auto-install Root (setsid)."
+  "versionCode": 31,
+  "versionName": "4.3.9",
+  "patchUrl": "https://github.com/Djaeger1/gemini-android-agent/releases/download/v4.3.9/GeminiAndroidAgent-v4.3.9-from-4.3.8b30.gaapatch",
+  "patchSha256": "20dc866179e32f23b060f0c42a47068c10c4d57e1228aa8144e765f7292f484a",
+  "patchBaseSha256": "63d295302bf53904c8f0775e526aad81f857a9ee75ad6ec21ed5587291bbe248",
+  "apkUrl": "https://github.com/Djaeger1/gemini-android-agent/releases/download/v4.3.9/GeminiAndroidAgent-v4.3.9-linux-pkg.apk",
+  "sha256": "9b9b075d3243c5049eff486e05b3c07718659b83898121099807e35631d47947",
+  "changelog": "Perbaikan loop banner Auto-Allow (saring teks pertanyaan & kunci kartu selesai)."
 }
