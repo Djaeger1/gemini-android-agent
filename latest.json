@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
+  "versionCode": 30,
   "versionName": "4.3.8",
   "apkUrl": "https://github.com/Djaeger1/gemini-android-agent/releases/download/v4.3.8/GeminiAndroidAgent-v4.3.8-linux-pkg.apk",
-  "sha256": "f3c166e1e78feca602547eb08d940ebd6b39d8f2107c1fb0a7fc32c61580c5be",
-  "changelog": "Build 29: Installer OTA terlepas (setsid) anti-FC & cek cache SHA-256."
+  "sha256": "63d295302bf53904c8f0775e526aad81f857a9ee75ad6ec21ed5587291bbe248",
+  "changelog": "Build 30: Notifikasi & auto-popup installer Non-Root + auto-install Root (setsid)."
 }
